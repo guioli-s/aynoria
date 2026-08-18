@@ -4,31 +4,68 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Section } from "@/components/layout/Section";
 import { ButtonLink } from "@/components/ui/ButtonLink";
+import { Eyebrow } from "@/components/typography/Eyebrow";
+import { Heading } from "@/components/typography/Heading";
+import { Text } from "@/components/typography/Text";
+import { ParallaxLayer } from "@/components/motion/ParallaxLayer";
+import { Reveal } from "@/components/motion/Reveal";
+import { absoluteUrl } from "@/lib/seo";
 
 export default function Home() {
+  const organizationJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    name: site.name,
+    url: absoluteUrl("/"),
+    description:
+      "Estúdio independente de tecnologia e produtos digitais especializado em sites, sistemas web, plataformas, MVPs, integrações, automações e UX/UI.",
+    areaServed: "BR",
+    serviceType: [
+      "Criação de sites profissionais",
+      "Desenvolvimento de sistemas personalizados",
+      "Desenvolvimento de produtos digitais",
+      "UX/UI",
+      "Integrações e automações",
+    ],
+  };
+
   return (
     <>
       <Header />
       <main id="conteudo">
         <section className="hero">
+          <div className="hero__visual" aria-hidden="true">
+            <ParallaxLayer className="hero__plane hero__plane--one" />
+            <ParallaxLayer className="hero__plane hero__plane--two" depth="medium" />
+          </div>
           <Container className="hero__inner">
-            <p className="eyebrow">Estudio de tecnologia e produtos digitais</p>
-            <h1>{site.hero.title}</h1>
-            <p className="hero__copy">{site.hero.description}</p>
-            <div className="hero__actions">
-              <ButtonLink href="#contato">Iniciar um projeto</ButtonLink>
-              <ButtonLink href="#projetos" variant="secondary">
-                Ver projetos
-              </ButtonLink>
-            </div>
+            <Reveal>
+              <Eyebrow>Estúdio de tecnologia e produtos digitais</Eyebrow>
+              <Heading as="h1" className="hero__title">
+                <span>Ideias ganham forma </span>
+                <span>quando tecnologia </span>
+                <span>encontra direção.</span>
+              </Heading>
+              <Text className="hero__copy" tone="muted">
+                {site.hero.description}
+              </Text>
+              <div className="hero__actions" aria-label="Ações principais">
+                <ButtonLink href="#contato">Iniciar um projeto</ButtonLink>
+                <ButtonLink href="#projetos" variant="secondary">
+                  Ver projetos
+                </ButtonLink>
+              </div>
+            </Reveal>
           </Container>
         </section>
 
         <Section id="manifesto" eyebrow="Manifesto" title={site.manifesto.title}>
-          <p className="section-copy">{site.manifesto.body}</p>
+          <Text className="section-copy" tone="muted">
+            {site.manifesto.body}
+          </Text>
         </Section>
 
-        <Section id="projetos" eyebrow="Projetos selecionados" title="Trabalho com raciocinio visivel">
+        <Section id="projetos" eyebrow="Projetos selecionados" title="Trabalho com raciocínio visível">
           <div className="editorial-list">
             {site.projects.map((project, index) => (
               <article className="project-row" key={project.title}>
@@ -37,9 +74,9 @@ export default function Home() {
                   <p className="project-row__meta">
                     {project.category} / {project.year}
                   </p>
-                  <h3>{project.title}</h3>
+                  <Heading as="h3">{project.title}</Heading>
                 </div>
-                <p>{project.summary}</p>
+                <Text>{project.summary}</Text>
               </article>
             ))}
           </div>
@@ -49,8 +86,8 @@ export default function Home() {
           <div className="capabilities">
             {site.capabilities.map((item) => (
               <article key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.description}</p>
+                <Heading as="h3">{item.title}</Heading>
+                <Text>{item.description}</Text>
               </article>
             ))}
           </div>
@@ -61,25 +98,30 @@ export default function Home() {
             {site.process.map((step) => (
               <li key={step.title}>
                 <span>{step.title}</span>
-                <p>{step.description}</p>
+                <Text>{step.description}</Text>
               </li>
             ))}
           </ol>
         </Section>
 
-        <Section id="sobre" eyebrow="Sobre" title="Proximidade de estudio, criterio de produto">
-          <p className="section-copy">{site.about}</p>
+        <Section id="sobre" eyebrow="Sobre" title="Proximidade de estúdio, critério de produto">
+          <Text className="section-copy" tone="muted">
+            {site.about}
+          </Text>
         </Section>
 
-        <Section id="contato" eyebrow="Contato" title="Vamos estruturar o proximo passo">
+        <Section id="contato" eyebrow="Contato" title="Vamos estruturar o próximo passo">
           <div className="contact-panel">
-            <p>{site.contact.message}</p>
+            <Text>{site.contact.message}</Text>
             <ButtonLink href={`mailto:${site.contact.email}`}>Falar com a Aynoria</ButtonLink>
           </div>
         </Section>
       </main>
       <Footer />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+      />
     </>
   );
 }
-

@@ -1,20 +1,22 @@
 export const site = {
+  name: "Aynoria",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   navigation: [
-    { label: "Inicio", href: "/" },
-    { label: "Projetos", href: "#projetos" },
-    { label: "Servicos", href: "#servicos" },
-    { label: "Sobre", href: "#sobre" },
-    { label: "Contato", href: "#contato" },
+    { label: "Início", href: "/" },
+    { label: "Projetos", href: "/projetos" },
+    { label: "Serviços", href: "/servicos" },
+    { label: "Sobre", href: "/sobre" },
+    { label: "Contato", href: "/contato" },
   ],
   hero: {
-    title: "Ideias ganham forma quando tecnologia encontra direcao.",
+    title: "Ideias ganham forma quando tecnologia encontra direção.",
     description:
-      "A Aynoria cria sites, sistemas e produtos digitais que unem estrategia, experiencia e engenharia.",
+      "Criamos sites, sistemas e produtos digitais sob medida, unindo estratégia, UX/UI e engenharia para transformar necessidades reais em experiências que funcionam.",
   },
   manifesto: {
-    title: "Tecnologia deve resolver, nao impressionar.",
+    title: "Tecnologia deve resolver, não impressionar.",
     body:
-      "Cada projeto nasce de uma pergunta simples: qual problema estamos realmente tentando resolver? A partir dai, estruturamos caminhos claros, interfaces cuidadosas e bases tecnicas preparadas para evoluir.",
+      "Antes de escrever código, entendemos o problema. Antes de desenhar telas, pensamos em quem vai utilizá-las. A partir daí, estruturamos caminhos claros, interfaces cuidadosas e bases técnicas preparadas para evoluir.",
   },
   projects: [
     {
@@ -22,7 +24,7 @@ export const site = {
       category: "Plataforma",
       year: "2026",
       summary:
-        "Espaco reservado para um estudo de caso real, com contexto, decisoes de produto, arquitetura e resultado.",
+        "Espaço reservado para um estudo de caso real, com contexto, decisões de produto, arquitetura e resultado.",
     },
     {
       title: "Sistema operacional interno",
@@ -36,48 +38,47 @@ export const site = {
     {
       title: "Produtos digitais",
       description:
-        "Da ideia ao lancamento, estruturamos plataformas capazes de validar, operar e crescer.",
+        "Da ideia ao lançamento, estruturamos plataformas digitais, MVPs e produtos SaaS capazes de validar, operar e crescer.",
     },
     {
       title: "Sistemas sob medida",
       description:
-        "Transformamos processos especificos em ferramentas claras, integradas e eficientes.",
+        "Transformamos processos específicos em sistemas web, ferramentas internas e fluxos operacionais claros.",
     },
     {
-      title: "Experiencias web",
+      title: "Experiências web",
       description:
-        "Criamos sites e interfaces que comunicam identidade, autoridade e valor.",
+        "Criamos sites profissionais, landing pages e interfaces que comunicam identidade, autoridade e valor.",
     },
     {
-      title: "Integracoes e automacoes",
+      title: "Integrações e automações",
       description:
-        "Conectamos ferramentas, dados e operacoes para reduzir trabalho manual e ruido.",
+        "Conectamos APIs, dados e operações para reduzir trabalho manual, ruído e ferramentas desconectadas.",
     },
   ],
   process: [
     {
       title: "Descoberta",
-      description: "Contexto, objetivos, restricoes e riscos antes de definir escopo.",
+      description: "Contexto, objetivos, restrições e riscos antes de definir escopo.",
     },
     {
-      title: "Definicao",
-      description: "Prioridades, arquitetura, criterios de sucesso e caminho de entrega.",
+      title: "Definição",
+      description: "Prioridades, arquitetura, critérios de sucesso e caminho de entrega.",
     },
     {
-      title: "Construcao",
-      description: "Design, desenvolvimento, integracoes e validacao em ciclos curtos.",
+      title: "Construção",
+      description: "Design, desenvolvimento, integrações e validação em ciclos curtos.",
     },
     {
-      title: "Evolucao",
-      description: "Acompanhamento, melhoria continua e novas oportunidades a partir do uso real.",
+      title: "Evolução",
+      description: "Acompanhamento, melhoria contínua e novas oportunidades a partir do uso real.",
     },
   ],
   about:
-    "Aynoria combina proximidade, criterio tecnico e pensamento de produto para transformar ideias e operacoes em experiencias digitais solidas, elegantes e funcionais.",
+    "Aynoria combina proximidade, critério técnico e pensamento de produto para transformar ideias e operações em experiências digitais sólidas, elegantes e funcionais.",
   contact: {
     message:
-      "Se existe uma ideia, processo ou produto que precisa ganhar forma, o primeiro passo e uma conversa clara sobre contexto, objetivos e possibilidades.",
+      "Se existe uma ideia, processo ou produto que precisa ganhar forma, o primeiro passo é uma conversa clara sobre contexto, objetivos e possibilidades.",
     email: "contato@aynoria.com",
   },
 } as const;
-

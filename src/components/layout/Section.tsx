@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
 import { Container } from "./Container";
+import { Eyebrow } from "@/components/typography/Eyebrow";
+import { Heading } from "@/components/typography/Heading";
 
 type SectionProps = {
   id: string;
@@ -13,12 +15,11 @@ export function Section({ id, eyebrow, title, children }: SectionProps) {
     <section className="section" id={id}>
       <Container>
         <div className="section__header">
-          <p className="eyebrow">{eyebrow}</p>
-          <h2>{title}</h2>
+          <Eyebrow>{eyebrow}</Eyebrow>
+          <Heading>{title}</Heading>
         </div>
         {children}
       </Container>
     </section>
   );
 }
-

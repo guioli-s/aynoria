@@ -21,5 +21,19 @@ pnpm build
 
 ## Fase atual
 
-Esta primeira entrega prepara a fundacao do projeto com Next.js, TypeScript, Tailwind CSS, conteudo local e uma Home inicial sem animacoes complexas.
+Esta base prepara o projeto com Next.js, TypeScript, Tailwind CSS, conteudo local, rotas principais, SEO tecnico inicial e uma experiencia visual em evolucao.
 
+## Validacao por pagina
+
+Antes de considerar uma pagina concluida, revisar:
+
+- SEO tecnico;
+- hierarquia de headings;
+- metadata;
+- responsividade;
+- tipografia;
+- espacamento;
+- acessibilidade;
+- performance;
+- consistencia visual;
+- comportamento do parallax.

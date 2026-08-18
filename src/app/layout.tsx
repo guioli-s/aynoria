@@ -1,14 +1,25 @@
 import type { Metadata } from "next";
 import "@/styles/globals.css";
+import { createMetadata } from "@/lib/seo";
+import { site } from "@/content/site";
+
+const homeMetadata = createMetadata({
+  title: "Aynoria | Sites, sistemas e produtos digitais",
+  description:
+    "Aynoria cria sites, sistemas e produtos digitais sob medida, unindo estratégia, UX/UI e engenharia para transformar necessidades reais em experiências claras.",
+});
 
 export const metadata: Metadata = {
-  title: {
-    default: "Aynoria | Sites, sistemas e produtos digitais",
-    template: "%s | Aynoria",
+  ...homeMetadata,
+  metadataBase: new URL(site.url),
+  applicationName: site.name,
+  authors: [{ name: site.name }],
+  creator: site.name,
+  publisher: site.name,
+  robots: {
+    index: true,
+    follow: true,
   },
-  description:
-    "Aynoria cria sites, sistemas e produtos digitais com identidade, estrategia e excelencia tecnica.",
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
 };
 
 export default function RootLayout({
