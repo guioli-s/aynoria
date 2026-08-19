@@ -18,22 +18,6 @@ export const site = {
     body:
       "Antes de escrever código, entendemos o problema. Antes de desenhar telas, pensamos em quem vai utilizá-las. A partir daí, estruturamos caminhos claros, interfaces cuidadosas e bases técnicas preparadas para evoluir.",
   },
-  projects: [
-    {
-      title: "Produto digital sob medida",
-      category: "Plataforma",
-      year: "2026",
-      summary:
-        "Espaço reservado para um estudo de caso real, com contexto, decisões de produto, arquitetura e resultado.",
-    },
-    {
-      title: "Sistema operacional interno",
-      category: "Sistema web",
-      year: "2026",
-      summary:
-        "Modelo editorial para demonstrar como processos manuais podem virar ferramentas claras e integradas.",
-    },
-  ],
   capabilities: [
     {
       title: "Produtos digitais",

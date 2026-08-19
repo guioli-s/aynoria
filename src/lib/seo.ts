@@ -5,6 +5,7 @@ type PageMetadata = {
   title: string;
   description: string;
   path?: string;
+  image?: string;
 };
 
 export function absoluteUrl(path = "/") {
@@ -14,8 +15,9 @@ export function absoluteUrl(path = "/") {
   return `${baseUrl}${normalizedPath}`;
 }
 
-export function createMetadata({ title, description, path = "/" }: PageMetadata): Metadata {
+export function createMetadata({ title, description, path = "/", image }: PageMetadata): Metadata {
   const url = absoluteUrl(path);
+  const images = image ? [{ url: absoluteUrl(image) }] : undefined;
 
   return {
     title,
@@ -30,12 +32,13 @@ export function createMetadata({ title, description, path = "/" }: PageMetadata)
       siteName: site.name,
       locale: "pt_BR",
       type: "website",
+      images,
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images,
     },
   };
 }
-

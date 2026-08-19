@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Container } from "./Container";
 import { Eyebrow } from "@/components/typography/Eyebrow";
 import { Heading } from "@/components/typography/Heading";
+import { Reveal } from "@/components/motion/Reveal";
 
 type SectionProps = {
   id: string;
@@ -14,10 +15,10 @@ export function Section({ id, eyebrow, title, children }: SectionProps) {
   return (
     <section className="section" id={id}>
       <Container>
-        <div className="section__header">
+        <Reveal className="section__header">
           <Eyebrow>{eyebrow}</Eyebrow>
           <Heading>{title}</Heading>
-        </div>
+        </Reveal>
         {children}
       </Container>
     </section>

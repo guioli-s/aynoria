@@ -7,8 +7,10 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Eyebrow } from "@/components/typography/Eyebrow";
 import { Heading } from "@/components/typography/Heading";
 import { Text } from "@/components/typography/Text";
+import { ProjectShowcase } from "@/components/projects/ProjectShowcase";
 import { ParallaxLayer } from "@/components/motion/ParallaxLayer";
 import { Reveal } from "@/components/motion/Reveal";
+import { featuredProjects } from "@/content/projects";
 import { absoluteUrl } from "@/lib/seo";
 
 export default function Home() {
@@ -66,20 +68,7 @@ export default function Home() {
         </Section>
 
         <Section id="projetos" eyebrow="Projetos selecionados" title="Trabalho com raciocínio visível">
-          <div className="editorial-list">
-            {site.projects.map((project, index) => (
-              <article className="project-row" key={project.title}>
-                <span className="project-row__number">{String(index + 1).padStart(2, "0")}</span>
-                <div>
-                  <p className="project-row__meta">
-                    {project.category} / {project.year}
-                  </p>
-                  <Heading as="h3">{project.title}</Heading>
-                </div>
-                <Text>{project.summary}</Text>
-              </article>
-            ))}
-          </div>
+          <ProjectShowcase projects={featuredProjects} />
         </Section>
 
         <Section id="servicos" eyebrow="Capacidades" title="Da ideia ao produto em funcionamento">
@@ -93,7 +82,7 @@ export default function Home() {
           </div>
         </Section>
 
-        <Section id="processo" eyebrow="Processo" title="Estrategia antes do codigo">
+        <Section id="processo" eyebrow="Processo" title="Estratégia antes do código">
           <ol className="process-list">
             {site.process.map((step) => (
               <li key={step.title}>

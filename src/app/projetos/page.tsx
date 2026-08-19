@@ -3,9 +3,8 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { PageHero } from "@/components/layout/PageHero";
 import { Section } from "@/components/layout/Section";
-import { Heading } from "@/components/typography/Heading";
-import { Text } from "@/components/typography/Text";
-import { site } from "@/content/site";
+import { ProjectShowcase } from "@/components/projects/ProjectShowcase";
+import { projects } from "@/content/projects";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createMetadata({
@@ -23,27 +22,13 @@ export default function ProjectsPage() {
         <PageHero
           eyebrow="Projetos"
           title="Cada projeto precisa mostrar raciocínio, não apenas uma tela bonita."
-          description="Os estudos de caso serão publicados quando houver conteúdo real para explicar contexto, problema, decisões, arquitetura, resultado e próximos passos."
+          description="Publicamos estudos de caso quando existe contexto suficiente para explicar o problema, as decisões de produto, a experiência e a engenharia por trás da entrega."
         />
-        <Section id="selecionados" eyebrow="Selecionados" title="Base preparada para estudos de caso">
-          <div className="editorial-list">
-            {site.projects.map((project, index) => (
-              <article className="project-row" key={project.title}>
-                <span className="project-row__number">{String(index + 1).padStart(2, "0")}</span>
-                <div>
-                  <p className="project-row__meta">
-                    {project.category} / {project.year}
-                  </p>
-                  <Heading as="h3">{project.title}</Heading>
-                </div>
-                <Text>{project.summary}</Text>
-              </article>
-            ))}
-          </div>
+        <Section id="selecionados" eyebrow="Selecionados" title="Projetos com contexto e intenção">
+          <ProjectShowcase projects={projects} />
         </Section>
       </main>
       <Footer />
     </>
   );
 }
-

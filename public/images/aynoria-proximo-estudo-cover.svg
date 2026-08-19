@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" aria-hidden="true">
+  <rect width="1600" height="1000" fill="#12100d"/>
+  <path d="M0 730h1600v270H0z" fill="#1d1a16"/>
+  <path d="M170 180h1260v640H170z" fill="none" stroke="#9c7a3d" stroke-opacity=".45"/>
+  <path d="M520 110h560v780H520z" fill="none" stroke="#f7f3ec" stroke-opacity=".18" transform="rotate(-8 800 500)"/>
+</svg>
