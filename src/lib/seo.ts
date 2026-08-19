@@ -6,7 +6,10 @@ type PageMetadata = {
   description: string;
   path?: string;
   image?: string;
+  type?: "website" | "article";
 };
+
+const defaultSocialImage = "/opengraph-image";
 
 export function absoluteUrl(path = "/") {
   const baseUrl = site.url.replace(/\/$/, "");
@@ -15,9 +18,17 @@ export function absoluteUrl(path = "/") {
   return `${baseUrl}${normalizedPath}`;
 }
 
-export function createMetadata({ title, description, path = "/", image }: PageMetadata): Metadata {
+export function createMetadata({ title, description, path = "/", image, type = "website" }: PageMetadata): Metadata {
   const url = absoluteUrl(path);
-  const images = image ? [{ url: absoluteUrl(image) }] : undefined;
+  const socialImage = absoluteUrl(image ?? defaultSocialImage);
+  const images = [
+    {
+      url: socialImage,
+      width: 1200,
+      height: 630,
+      alt: `${title} — Aynoria`,
+    },
+  ];
 
   return {
     title,
@@ -31,7 +42,7 @@ export function createMetadata({ title, description, path = "/", image }: PageMe
       url,
       siteName: site.name,
       locale: "pt_BR",
-      type: "website",
+      type,
       images,
     },
     twitter: {

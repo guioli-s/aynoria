@@ -7,7 +7,7 @@ Esta etapa implementa a vitrine de projetos, a primeira página de estudo de cas
 ## Decisões de produto
 
 - O primeiro estudo de caso documenta a própria presença digital da Aynoria, evitando inventar clientes, métricas ou resultados.
-- Projetos sem narrativa suficiente aparecem como "em preparação" e não geram páginas vazias ou URLs indexáveis.
+- Projetos sem narrativa suficiente não são publicados nem recebem páginas vazias ou URLs indexáveis.
 - A apresentação prioriza contexto, decisões de produto, UX/UI e engenharia, conforme o posicionamento da marca.
 - Os recursos visuais são composições editoriais próprias, com dimensões conhecidas e textos alternativos quando comunicam conteúdo.
 
@@ -17,7 +17,7 @@ Esta etapa implementa a vitrine de projetos, a primeira página de estudo de cas
 - Componente editorial reutilizado na Home e em `/projetos`.
 - Imagem responsiva com `next/image`, dimensões conhecidas, `sizes`, carregamento prioritário apenas no primeiro projeto e estado mobile próprio.
 - Interação completa por link, teclado e foco; hover funciona somente como refinamento.
-- Estado "em preparação" é visualmente distinto e não é interativo.
+- A listagem contém somente o estudo de caso que possui contexto verificável.
 
 ## Fase 5 — Página de projeto
 

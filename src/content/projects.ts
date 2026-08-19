@@ -5,6 +5,7 @@ export type Project = {
   title: string;
   summary: string;
   year: number;
+  updatedAt: string;
   category: string;
   cover: {
     src: string;
@@ -41,6 +42,7 @@ export const projects: readonly Project[] = [
     summary:
       "Estrutura editorial, direção visual e engenharia para apresentar um estúdio de produtos digitais com clareza, identidade e espaço para evoluir.",
     year: 2026,
+    updatedAt: "2026-08-19",
     category: "Estratégia, UX/UI e desenvolvimento web",
     cover: {
       src: "/images/aynoria-presenca-digital-cover.svg",
@@ -97,27 +99,9 @@ export const projects: readonly Project[] = [
       ],
     },
   },
-  {
-    slug: "proximo-estudo",
-    title: "Próximo estudo em preparação",
-    summary:
-      "Novos projetos entram nesta seleção somente quando houver contexto real, decisões relevantes e uma história que valha ser compartilhada.",
-    year: 2026,
-    category: "Em preparação",
-    cover: {
-      src: "/images/aynoria-proximo-estudo-cover.svg",
-      alt: "",
-      width: 1600,
-      height: 1000,
-    },
-    technologies: [],
-    role: "",
-    featured: false,
-    status: "preparing",
-  },
 ] as const;
 
-export const featuredProjects = projects.filter((project) => project.featured || project.status === "preparing");
+export const featuredProjects = projects.filter((project) => project.featured);
 
 export const publishedProjects = projects.filter(
   (project): project is Project & { caseStudy: NonNullable<Project["caseStudy"]> } =>

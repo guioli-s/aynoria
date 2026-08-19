@@ -1,26 +1,27 @@
 # Decisoes de implementacao
 
-## Escopo do primeiro PR
+## Escopo do PR
 
-O repositorio estava vazio. Por isso, a primeira entrega foca na fundacao:
+O repositório partiu vazio e evoluiu até uma presença digital completa:
 
 - projeto Next.js com App Router;
-- TypeScript estrito;
+- TypeScript estrito e conteúdo local tipado;
 - Tailwind CSS v4;
-- conteudo local em TypeScript;
-- estrutura inicial de componentes;
-- Home narrativa sem motion complexo;
-- estilos globais com tokens visuais iniciais;
-- documentacao basica.
+- rotas editoriais, projeto publicado e imagens responsivas;
+- SEO por rota, sitemap, robots, dados estruturados e imagens sociais;
+- motion e parallax progressivos, sem biblioteca de animação;
+- acessibilidade, estados de erro e headers defensivos;
+- testes unitários, integração, E2E e CI;
+- runbooks de pré e pós-lançamento.
 
 ## Relacao com os documentos
 
 `POSITIONING.md` orienta produto, mensagem e tom. `ROADMAP.md` orienta stack, arquitetura, sequenciamento e criterios tecnicos.
 
-## Riscos conhecidos
+## Limites conhecidos
 
-- projetos, bio, links sociais e e-mail ainda precisam de dados reais;
-- imagens e estudos de caso devem ser adicionados sem inventar resultados;
-- motion e parallax devem entrar somente depois da estrutura funcionar bem;
-- deploy de preview depende de configuracao externa na Vercel.
-
+- existe um único estudo de caso porque não há material real autorizado para outros;
+- bio, clientes, depoimentos e métricas não foram inventados;
+- domínio, HTTPS, deploy, Search Console e analytics dependem de configuração externa;
+- Core Web Vitals de campo exigem tráfego real;
+- a validação visual automatizada usa Chromium; Safari deve ser revisado em hardware Apple antes do lançamento público.

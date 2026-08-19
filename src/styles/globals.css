@@ -933,6 +933,39 @@ nav a[aria-current="page"]::after {
   text-transform: uppercase;
 }
 
+.status-page {
+  min-height: calc(100svh - 76px);
+  display: flex;
+  align-items: center;
+  padding-block: var(--space-section);
+}
+
+.status-page__content {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.status-page h1 {
+  max-width: 920px;
+  font-size: clamp(3rem, 8vw, 7rem);
+}
+
+.status-page .text {
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+}
+
+.status-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+.status-page__actions button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
 .site-footer {
   border-top: 1px solid var(--color-line);
   padding-block: 2rem;

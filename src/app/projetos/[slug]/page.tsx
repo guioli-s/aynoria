@@ -35,6 +35,7 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
     description: project.summary,
     path: `/projetos/${project.slug}`,
     image: `/projetos/${project.slug}/opengraph-image`,
+    type: "article",
   });
 }
 

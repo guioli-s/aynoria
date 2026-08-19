@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "@/styles/globals.css";
 import { createMetadata } from "@/lib/seo";
 import { site } from "@/content/site";
+import { MotionController } from "@/components/motion/MotionController";
 
 const homeMetadata = createMetadata({
   title: "Aynoria | Sites, sistemas e produtos digitais",
@@ -16,10 +17,9 @@ export const metadata: Metadata = {
   authors: [{ name: site.name }],
   creator: site.name,
   publisher: site.name,
-  robots: {
-    index: true,
-    follow: true,
-  },
+  verification: process.env.GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.GOOGLE_SITE_VERIFICATION }
+    : undefined,
 };
 
 export default function RootLayout({
@@ -29,7 +29,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR">
-      <body>{children}</body>
+      <body>
+        {children}
+        <MotionController />
+      </body>
     </html>
   );
 }
