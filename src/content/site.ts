@@ -60,9 +60,34 @@ export const site = {
   ],
   about:
     "Aynoria combina proximidade, critério técnico e pensamento de produto para transformar ideias e operações em experiências digitais sólidas, elegantes e funcionais.",
+  principles: [
+    {
+      title: "Clareza antes da complexidade",
+      description:
+        "Decisões de produto e tecnologia precisam ser compreensíveis. O trabalho começa organizando o problema, as prioridades e os critérios de sucesso.",
+    },
+    {
+      title: "Design como parte da engenharia",
+      description:
+        "Interface, acessibilidade e arquitetura são discutidas juntas porque a qualidade percebida depende de como o produto funciona e de como ele é utilizado.",
+    },
+    {
+      title: "Base preparada para evoluir",
+      description:
+        "Cada escolha considera manutenção, contexto e próximos passos, sem adicionar complexidade antes que ela seja necessária.",
+    },
+  ],
   contact: {
     message:
       "Se existe uma ideia, processo ou produto que precisa ganhar forma, o primeiro passo é uma conversa clara sobre contexto, objetivos e possibilidades.",
     email: "contato@aynoria.com",
+    availability:
+      "A disponibilidade e o formato de trabalho são confirmados depois de entender escopo, momento e prioridades do projeto.",
   },
+  social: [
+    {
+      label: "GitHub",
+      href: "https://github.com/guioli-s",
+    },
+  ],
 } as const;

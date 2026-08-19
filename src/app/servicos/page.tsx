@@ -6,6 +6,7 @@ import { PageHero } from "@/components/layout/PageHero";
 import { Section } from "@/components/layout/Section";
 import { Heading } from "@/components/typography/Heading";
 import { Text } from "@/components/typography/Text";
+import { ButtonLink } from "@/components/ui/ButtonLink";
 import { site } from "@/content/site";
 import { createMetadata } from "@/lib/seo";
 
@@ -45,9 +46,27 @@ export default function ServicesPage() {
             </Text>
           </Container>
         </section>
+        <Section id="processo" eyebrow="Processo" title="Da descoberta à evolução">
+          <ol className="process-list">
+            {site.process.map((step) => (
+              <li key={step.title}>
+                <span>{step.title}</span>
+                <Text>{step.description}</Text>
+              </li>
+            ))}
+          </ol>
+        </Section>
+        <Section id="proximo-passo" eyebrow="Próximo passo" title="Primeiro, precisamos entender o problema">
+          <div className="contact-panel">
+            <Text>
+              A conversa inicial ajuda a identificar contexto, restrições e o formato de trabalho mais responsável para
+              o projeto.
+            </Text>
+            <ButtonLink href="/contato">Iniciar um projeto</ButtonLink>
+          </div>
+        </Section>
       </main>
       <Footer />
     </>
   );
 }
-

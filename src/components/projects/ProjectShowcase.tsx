@@ -21,7 +21,6 @@ export function ProjectShowcase({ projects }: ProjectShowcaseProps) {
                 <Image
                   alt={project.cover.alt}
                   fill
-                  priority={index === 0}
                   sizes="(max-width: 760px) 100vw, (max-width: 1120px) 92vw, 1160px"
                   src={project.cover.src}
                 />
