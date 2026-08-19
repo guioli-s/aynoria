@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Sistema responsivo da Aynoria</title>
+  <desc id="desc">Três enquadramentos representam a adaptação da interface para desktop, tablet e celular.</desc>
+  <rect width="1600" height="1000" fill="#e8dfd2"/>
+  <text x="100" y="130" fill="#9c7a3d" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">SISTEMA RESPONSIVO</text>
+  <g fill="#f7f3ec" stroke="#d6cabb" stroke-width="2">
+    <rect x="100" y="210" width="850" height="620"/>
+    <rect x="1010" y="290" width="330" height="540"/>
+    <rect x="1390" y="390" width="150" height="440" rx="18"/>
+  </g>
+  <g fill="#12100d" font-family="Georgia, Times New Roman, serif" font-weight="600">
+    <text x="155" y="390" font-size="96">Aynoria</text>
+    <text x="1050" y="430" font-size="54">Aynoria</text>
+    <text x="1410" y="480" font-size="25">Aynoria</text>
+  </g>
+  <g stroke="#9c7a3d" stroke-width="3">
+    <line x1="155" y1="455" x2="760" y2="455"/>
+    <line x1="1050" y1="475" x2="1275" y2="475"/>
+    <line x1="1410" y1="510" x2="1515" y2="510"/>
+  </g>
+  <g fill="#3b352e" font-family="Arial, Helvetica, sans-serif" font-size="22">
+    <text x="155" y="530">Uma composição própria para cada largura.</text>
+    <text x="1050" y="540">Ritmo recalibrado.</text>
+  </g>
+</svg>

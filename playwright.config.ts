@@ -1,0 +1,32 @@
+import { defineConfig } from "@playwright/test";
+
+const baseURL = "http://127.0.0.1:3000";
+
+export default defineConfig({
+  testDir: "./e2e",
+  fullyParallel: true,
+  forbidOnly: Boolean(process.env.CI),
+  retries: process.env.CI ? 2 : 0,
+  reporter: "list",
+  use: {
+    baseURL,
+    channel: process.env.CI ? undefined : "chrome",
+    trace: "on-first-retry",
+  },
+  webServer: {
+    command: "pnpm start --hostname 127.0.0.1 --port 3000",
+    url: baseURL,
+    reuseExistingServer: !process.env.CI,
+    timeout: 120_000,
+  },
+  projects: [
+    {
+      name: "desktop",
+      use: { viewport: { width: 1440, height: 900 } },
+    },
+    {
+      name: "mobile",
+      use: { hasTouch: true, viewport: { width: 390, height: 844 } },
+    },
+  ],
+});

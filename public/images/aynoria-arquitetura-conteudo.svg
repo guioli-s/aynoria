@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Arquitetura de conteúdo da Aynoria</title>
+  <desc id="desc">Posicionamento conectado a serviços, projetos e contato por uma estrutura editorial.</desc>
+  <rect width="1600" height="1000" fill="#12100d"/>
+  <text x="110" y="145" fill="#9c7a3d" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">ARQUITETURA DE CONTEÚDO</text>
+  <text x="108" y="275" fill="#f7f3ec" font-family="Georgia, Times New Roman, serif" font-size="86">Clareza antes da camada visual.</text>
+  <g fill="none" stroke="#f7f3ec" stroke-opacity=".28" stroke-width="2">
+    <path d="M330 510h270M740 510h240M1120 510h230"/>
+    <rect x="110" y="420" width="220" height="180"/>
+    <rect x="600" y="420" width="140" height="180"/>
+    <rect x="980" y="420" width="140" height="180"/>
+    <rect x="1350" y="420" width="140" height="180"/>
+  </g>
+  <g fill="#f7f3ec" font-family="Arial, Helvetica, sans-serif" font-size="25">
+    <text x="150" y="520">Posicionamento</text>
+    <text x="625" y="520">Serviços</text>
+    <text x="1000" y="520">Projetos</text>
+    <text x="1372" y="520">Contato</text>
+  </g>
+  <text x="110" y="820" fill="#a9a096" font-family="Arial, Helvetica, sans-serif" font-size="27">Cada rota responde uma pergunta real e conduz ao próximo passo.</text>
+</svg>
